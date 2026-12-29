@@ -1,6 +1,6 @@
 # 7ames.bond
 
-Source for [7ames.bond](https://7ames.bond/) — static site served by GitHub Pages
+Source for [7ames.bond](https://7ames.bond/), a static site served by GitHub Pages
 (user site `purwowd.github.io` pointed at the `7ames.bond` custom domain).
 
 No build step, no Jekyll, no dependencies. `.nojekyll` makes GitHub Pages serve
@@ -27,7 +27,7 @@ CNAME                   7ames.bond
 ## Publish a new Field Note
 
 1. Copy `notes/_template.html` to `notes/<slug>.html`.
-2. Replace the title, `FN-xxx` number, date, subject, read time, lede, and body —
+2. Replace the title, `FN-xxx` number, date, subject, read time, lede, and body,
    and delete the robots `noindex` meta tag from the copy.
 3. Add a matching card inside `.notes-grid` in `index.html` (search for
    `FIELD NOTE TEMPLATE`).

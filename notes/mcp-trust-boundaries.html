@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; worker-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="referrer" content="no-referrer">
-  <title>Trust boundaries of MCP agents — 7AMES.BOND</title>
-  <meta name="description" content="Tool calls are a privilege boundary. Where the model’s authority ends — and where authorization has to begin.">
+  <title>Trust boundaries of MCP agents | 7AMES.BOND</title>
+  <meta name="description" content="Tool calls are a privilege boundary. Where the model’s authority ends, and where authorization has to begin.">
   <meta name="author" content="7AMES.BOND">
   <meta name="theme-color" content="#070809">
   <meta name="color-scheme" content="dark">
@@ -15,17 +15,17 @@
   <!-- Open Graph -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="7AMES.BOND">
-  <meta property="og:title" content="Trust boundaries of MCP agents — 7AMES.BOND">
-  <meta property="og:description" content="Tool calls are a privilege boundary. Where the model’s authority ends — and where authorization has to begin.">
+  <meta property="og:title" content="Trust boundaries of MCP agents | 7AMES.BOND">
+  <meta property="og:description" content="Tool calls are a privilege boundary. Where the model’s authority ends, and where authorization has to begin.">
   <meta property="og:url" content="https://7ames.bond/notes/mcp-trust-boundaries.html">
   <meta property="og:image" content="https://7ames.bond/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="7AMES.BOND — Licensed to Break">
+  <meta property="og:image:alt" content="7AMES.BOND: Licensed to Break">
   <meta property="article:published_time" content="2026-12-08">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Trust boundaries of MCP agents — 7AMES.BOND">
-  <meta name="twitter:description" content="Tool calls are a privilege boundary. Where the model’s authority ends — and where authorization has to begin.">
+  <meta name="twitter:title" content="Trust boundaries of MCP agents | 7AMES.BOND">
+  <meta name="twitter:description" content="Tool calls are a privilege boundary. Where the model’s authority ends, and where authorization has to begin.">
   <meta name="twitter:image" content="https://7ames.bond/assets/og-image.png">
 
   <link rel="icon" href="../assets/favicon.ico" sizes="any">
@@ -46,7 +46,7 @@
 
   <header class="site-header" id="site-header">
     <div class="container header__inner">
-      <a class="brand" href="../index.html" aria-label="7AMES.BOND — home">
+      <a class="brand" href="../index.html" aria-label="7AMES.BOND, home">
         <img src="../assets/logo.png" alt="7AMES.BOND" width="1009" height="202">
       </a>
 
@@ -79,7 +79,7 @@
     </nav>
     <div class="mobile-menu__foot">
       <a href="mailto:hello@7ames.bond">hello@7ames.bond</a>
-      <span>Operational — 2026</span>
+      <span>Operational · 2026</span>
     </div>
   </div>
 
@@ -110,21 +110,21 @@
             <dd>5 min</dd>
           </div>
         </dl>
-        <p class="article-lede reveal" data-d="0.16s">Tool calls are a privilege boundary. Where the model’s authority ends — and where authorization has to begin.</p>
+        <p class="article-lede reveal" data-d="0.16s">Tool calls are a privilege boundary. Where the model’s authority ends, and where authorization has to begin.</p>
       </header>
 
       <div class="article-body">
-        <p>An LLM with tools is an authorization system wearing a language model. Everything the agent can do, it does by calling a tool — and a tool call is a privilege boundary whether or not the design treats it like one.</p>
+        <p>An LLM with tools is an authorization system wearing a language model. Everything the agent can do, it does by calling a tool. A tool call is a privilege boundary whether or not the design treats it like one.</p>
 
         <h2>The model is not a security boundary</h2>
-        <p>System prompts are documentation, not enforcement. A model that can be persuaded, confused, or fed hostile context will eventually be — prompt injection is not an edge case, it is the baseline threat model for anything that reads untrusted input.</p>
-        <p>So the question is never “will the model obey?” It is “what can the model do when it doesn’t?”</p>
+        <p>System prompts are documentation, not enforcement. A model that can be persuaded, confused, or fed hostile context will eventually be. Prompt injection is not an edge case. It is the baseline threat model for anything that reads untrusted input.</p>
+        <p>The useful question is not “will the model obey?” but “what can it do when it doesn’t?”</p>
 
         <h2>Where the boundary actually sits</h2>
         <ul>
           <li><strong>In the broker, not the prompt.</strong> Tool schemas, argument validation, and rate limits belong in the layer that executes calls.</li>
-          <li><strong>In scoped credentials.</strong> A tool should hold the least authority its job needs — not the session’s full identity.</li>
-          <li><strong>In human confirmation.</strong> Irreversible actions — writes, payments, sends — deserve a checkpoint a prompt cannot forge.</li>
+          <li><strong>In scoped credentials.</strong> A tool should hold the least authority its job needs, not the session’s full identity.</li>
+          <li><strong>In human confirmation.</strong> Irreversible actions such as writes, payments, and sends deserve a checkpoint a prompt cannot forge.</li>
           <li><strong>In the log.</strong> Every call, its arguments, and who authorized it, recorded where the model cannot edit the record.</li>
         </ul>
 
@@ -132,12 +132,12 @@
         <ol>
           <li>Can untrusted content reach a tool argument without passing a validator?</li>
           <li>Do two tools combine into an action neither is allowed to do alone?</li>
-          <li>Does a human see the exact call before it runs — or only the model’s summary of it?</li>
+          <li>Does a human see the exact call before it runs, or only the model’s summary of it?</li>
           <li>When a call fails, who retries, and with whose authority?</li>
         </ol>
 
         <h2>Design for the failure</h2>
-        <p>Agent systems fail interestingly: not with a crash, but with a confident sequence of legitimate-looking calls. The fix is not a better prompt. It is a ceiling that holds when the model is wrong — tightly scoped tools, validated arguments, and audit trails that survive a bad day.</p>
+        <p>Agent systems tend to fail quietly: a confident sequence of legitimate-looking calls that adds up to something nobody authorized. A better prompt does not fix that. What fixes it is a ceiling that holds when the model is wrong, built from tightly scoped tools, validated arguments, and audit trails that survive a bad day.</p>
 
         <div class="callout">
           <p>If the model can be talked into it, it was never authorized.</p>
@@ -161,7 +161,7 @@
   <footer class="site-footer">
     <div class="container footer__inner">
       <div class="footer__brand">
-        <a class="brand" href="../index.html" aria-label="7AMES.BOND — home">
+        <a class="brand" href="../index.html" aria-label="7AMES.BOND, home">
           <img src="../assets/logo.png" alt="7AMES.BOND" width="1009" height="202" loading="lazy">
         </a>
         <p>Offensive security research. Licensed to break.</p>
@@ -183,7 +183,7 @@
     </div>
 
     <div class="container footer__bottom">
-      <p>© <span id="year">2026</span> 7AMES.BOND — All rights reserved.</p>
+      <p>© <span id="year">2026</span> 7AMES.BOND. All rights reserved.</p>
       <p class="footer__tag">Shaken, not stirred.</p>
     </div>
   </footer>

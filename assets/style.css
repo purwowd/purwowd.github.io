@@ -1,5 +1,5 @@
 /* ==========================================================================
-   7AMES.BOND — Offensive Security Research
+   7AMES.BOND · Offensive Security Research
    Licensed to break.
    ========================================================================== */
 
@@ -191,7 +191,7 @@ h3 {
   -webkit-text-fill-color: transparent;
 }
 
-/* Animation timing utilities — CSP-safe replacement for inline style="--d/--i" */
+/* Animation timing utilities: CSP-safe replacement for inline style="--d/--i" */
 [data-d="0s"] { --d: 0s; }
 [data-d="0.05s"] { --d: 0.05s; }
 [data-d="0.06s"] { --d: 0.06s; }

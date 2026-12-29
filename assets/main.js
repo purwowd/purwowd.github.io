@@ -22,7 +22,7 @@
       try {
         sessionStorage.setItem("bond-intro", "1");
       } catch (e) {
-        /* storage unavailable — intro simply replays next time */
+        /* storage unavailable, intro simply replays next time */
       }
       intro.removeEventListener("click", skip);
       window.removeEventListener("keydown", onKey);

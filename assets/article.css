@@ -1,5 +1,5 @@
 /* ==========================================================================
-   7AMES.BOND — Field Note article pages
+   7AMES.BOND · Field Note article pages
    Loaded after style.css; tokens, header, footer, buttons and reveal
    utilities come from there.
    ========================================================================== */
@@ -133,7 +133,7 @@
   padding-left: 1.5rem;
 }
 .article-body ul li::before {
-  content: "—";
+  content: "•";
   position: absolute;
   left: 0;
   color: var(--red);

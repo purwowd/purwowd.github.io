@@ -12,6 +12,6 @@
     const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!seen && !calm) html.classList.add("is-intro");
   } catch (e) {
-    /* storage unavailable — intro simply replays next time */
+    /* storage unavailable, intro simply replays next time */
   }
 })();
