@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; worker-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>From Definition to Corollary — 7AMES.BOND</title>
+  <meta name="description" content="Definitions, axioms, propositions, conjectures, lemmas, theorems, corollaries — what the words mean, and where each rung sits in security research.">
+  <meta name="author" content="7AMES.BOND">
+  <meta name="theme-color" content="#070809">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://7ames.bond/notes/from-definition-to-corollary.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="7AMES.BOND">
+  <meta property="og:title" content="From Definition to Corollary — 7AMES.BOND">
+  <meta property="og:description" content="Definitions, axioms, propositions, conjectures, lemmas, theorems, corollaries — what the words mean, and where each rung sits in security research.">
+  <meta property="og:url" content="https://7ames.bond/notes/from-definition-to-corollary.html">
+  <meta property="og:image" content="https://7ames.bond/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="7AMES.BOND — Licensed to Break">
+  <meta property="article:published_time" content="2026-12-29">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="From Definition to Corollary — 7AMES.BOND">
+  <meta name="twitter:description" content="Definitions, axioms, propositions, conjectures, lemmas, theorems, corollaries — what the words mean, and where each rung sits in security research.">
+  <meta name="twitter:image" content="https://7ames.bond/assets/og-image.png">
+
+  <link rel="icon" href="../assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+
+  <link rel="preload" href="../assets/fonts/bebas-neue-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/article.css">
+  <script src="../assets/boot.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#article">Skip to article</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="../index.html" aria-label="7AMES.BOND — home">
+        <img src="../assets/logo.png" alt="7AMES.BOND" width="1009" height="202">
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html#dossier"><span>01</span>Dossier</a>
+        <a href="../index.html#arsenal"><span>02</span>Arsenal</a>
+        <a href="../index.html#doctrine"><span>03</span>Doctrine</a>
+        <a href="../index.html#bench"><span>04</span>Bench</a>
+        <a href="../index.html#field-notes"><span>05</span>Field Notes</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm" href="../index.html#channel">Open Channel</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu" inert>
+    <nav class="mobile-menu__nav" aria-label="Mobile primary">
+      <a href="../index.html#dossier" data-i="0"><span>01</span>Dossier</a>
+      <a href="../index.html#arsenal" data-i="1"><span>02</span>Arsenal</a>
+      <a href="../index.html#doctrine" data-i="2"><span>03</span>Doctrine</a>
+      <a href="../index.html#bench" data-i="3"><span>04</span>Bench</a>
+      <a href="../index.html#field-notes" data-i="4"><span>05</span>Field Notes</a>
+      <a href="../index.html#channel" data-i="5"><span>06</span>Channel</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="mailto:hello@7ames.bond">hello@7ames.bond</a>
+      <span>Operational — 2026</span>
+    </div>
+  </div>
+
+  <main id="article" class="article-main">
+    <article class="container">
+      <header class="article-head">
+        <a class="article-back reveal" href="../index.html#field-notes">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          Field Notes
+        </a>
+        <p class="kicker reveal"><span>FN-004</span> // Field Note</p>
+        <h1 class="article-title reveal" data-d="0.06s">From Definition to Corollary</h1>
+        <dl class="article-meta reveal" data-d="0.12s">
+          <div>
+            <dt>Date</dt>
+            <dd><time datetime="2026-12-29">29 Dec 2026</time></dd>
+          </div>
+          <div>
+            <dt>File</dt>
+            <dd>FN-004</dd>
+          </div>
+          <div>
+            <dt>Subject</dt>
+            <dd>Method · Proof</dd>
+          </div>
+          <div>
+            <dt>Read</dt>
+            <dd>6 min</dd>
+          </div>
+        </dl>
+        <p class="article-lede reveal" data-d="0.16s">Security research borrows the mathematician’s ladder of certainty. Know which rung you are standing on — and never call a conjecture a theorem.</p>
+      </header>
+
+      <div class="article-body">
+        <p>Security research borrows its vocabulary from the courtroom, the workshop, and — more than it admits — the mathematician. The rungs of the proof ladder are not decoration: each one names how much you actually know — what you have agreed on, what you have assumed, and what you can defend when someone says <em>prove it</em>.</p>
+
+        <p>Most bad security writing collapses every rung into a single word: <em>bug</em>. A hunch gets called a finding, a crash gets called a takeover, a pattern seen twice gets called a vulnerability class. The ladder is how you keep yourself honest — and how you know which rung you are standing on.</p>
+
+        <h2>The ladder at a glance</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Rung</th>
+                <th scope="col">In one sentence</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Definition</td><td>The agreed meaning of the words.</td></tr>
+              <tr><td>Axiom</td><td>The rule of the game — accepted, not proven.</td></tr>
+              <tr><td>Proposition</td><td>A statement put on the table — true or false, and testable.</td></tr>
+              <tr><td>Conjecture</td><td>A pattern that looks true, not yet proven.</td></tr>
+              <tr><td>Lemma</td><td>A small proven step, used to build the proof.</td></tr>
+              <tr><td>Theorem</td><td>The main result — proven.</td></tr>
+              <tr><td>Corollary</td><td>What falls out of the theorem for free.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Definition — what it means</h2>
+        <p>Every argument starts with a decision: what the words mean. A definition is the agreed meaning of a term — a boundary drawn sharp enough that a claim about it can be judged true or false.</p>
+        <p>In security research, definitions are the contract behind the finding. What counts as <strong>vulnerable</strong>? What is the asset, the attacker, the impact? If “remote code execution” can mean anything from a crash on a lab bench to an unauthenticated takeover of production, the finding cannot be verified — and it cannot be written honestly. Define first: the input channel, the privilege gained, the condition required, the boundary crossed.</p>
+        <p>A definition makes no claim about reality; it is a decision about language. But it is where careless research dies: shift the definition mid-argument and you can prove anything — to yourself most of all.</p>
+
+        <h2>Axiom — the rule of the game</h2>
+        <p>An axiom is a rule accepted without proof. It is the ground you stand on, not something you demonstrate: in mathematics the starting point, in research the assumptions declared before the first experiment.</p>
+        <p>For security work, axioms are the threat model and the scope: the attacker controls one request and nothing more; the code is public; the trust boundary sits between the edge proxy and the service; the target is the inventoried lab device, and nothing outside it. These are not findings, and they are not tested — they are declared, then held to.</p>
+        <p>Two rules follow. Write your axioms down: an unstated assumption is a lie waiting to happen. And know that a broken axiom breaks everything above it — when reality contradicts the threat model, an attacker capability that should not exist, a path that should not be reachable, do not patch the conclusion. Reopen the axiom.</p>
+
+        <h2>Proposition — the statement on the table</h2>
+        <p>A proposition is a statement put on the table: clear, precise, and either true or false. It is the workhorse of an argument — a claim about the system that can be tested, argued, and either proven or struck down.</p>
+        <p>In security work, propositions are the concrete assertions that move a chain forward: “this endpoint parses <code>Content-Length</code> as a signed integer”, “this token check runs before the session is loaded”, “this allocation can be reached without authentication”. Each one is small enough to settle, and each one says something about the world — so unlike a definition, it can be wrong.</p>
+
+        <h2>Conjecture — the pattern that looks true</h2>
+        <p>A conjecture is a claim you believe but have not proven. It usually arrives as a pattern: the same shape seen twice, three times, in places that should not share a flaw. It looks true. It keeps appearing.</p>
+        <p>Conjecture is the engine of discovery. Almost every bug class begins as “the same flaw, again” — a pattern across targets, a suspicion that a design convention travels together with its mistake. Variant hunting runs on it: one finding becomes “the same shape must live elsewhere”, and the count goes up.</p>
+        <p>But a conjecture is not a finding, and a pattern is not a proof. State it precisely, then try to break it. The ones that survive get promoted; the ones that do not were worth the coffee. The classic mistake is publishing a conjecture in the clothes of a theorem — the pattern held often enough that nobody re-checked.</p>
+
+        <h2>Lemma — the small proven steps</h2>
+        <p>A lemma is a small theorem used to build a larger one: a stepping stone, already proven, that connects the axioms to the main result. Lemmas are where a proof does its quiet work — each one is narrow, checkable, and true on its own.</p>
+        <p>Security research runs on lemmas. An exploit chain is a sequence of them: “the parser accepts a negative length”, “the allocator truncates that length to a small buffer”, “the copy loop still uses the raw value”. Each step is demonstrated with a witness — a packet, a register, a debugger line — and each one stands on the axioms declared at the start. Most of the engineering effort lives here; a chain is only as strong as its weakest lemma.</p>
+        <p>A useful habit: number them. When a finding falls apart, the question is almost never whether the target was hard — it is which lemma was never actually proven.</p>
+
+        <h2>Theorem — proven</h2>
+        <p>A theorem is the main result, proven from the definitions, the axioms, and the lemmas. Nothing left on credit: every step has a witness.</p>
+        <p>In security research, a theorem is the end-to-end proof on the real target: the chain that runs from attacker-controlled input to the claimed impact, reproduced from a clean state, on the system that matters. The proof is the evidence — requests, registers, memory, output. A crash is a proposition. A chain that survives contact with the real target is a theorem.</p>
+        <p>The house rule applies: if it only works in theory, it isn’t a finding. A theorem here is not a convincing slide — it is something that ran.</p>
+
+        <h2>Corollary — what falls out of it</h2>
+        <p>A corollary is what follows immediately from a theorem once the hard proof is done: a consequence that needs no new heavy machinery, just one line of reasoning from the result you already hold.</p>
+        <p>In security practice the corollaries are often the most valuable part of the yield: sibling code paths that share the same flaw, other services built on the same parser, a second primitive falling out of the same corruption, the detection rule and the fix that follow directly. The theorem proves one thing; the corollaries say how far it actually reaches.</p>
+        <p>A single bug becomes a class when its corollaries are written down. That is where defenders get their money’s worth — the fix that closes every door the theorem opened.</p>
+
+        <h2>The ladder in one example</h2>
+        <p>Toy example, cleaned up — a lab appliance that parses an HTTP header:</p>
+        <ol>
+          <li><strong>Definition.</strong> “Finding” means unauthenticated network input produces memory corruption on the lab appliance.</li>
+          <li><strong>Axiom.</strong> The attacker controls one request; no session; the device is the inventoried lab target.</li>
+          <li><strong>Conjecture.</strong> Length-prefixed parsers in this codebase trust their input — flagged after two similar shapes elsewhere.</li>
+          <li><strong>Proposition.</strong> This endpoint accepts a negative <code>Content-Length</code> and passes it to the allocator.</li>
+          <li><strong>Lemma.</strong> The header is read as signed; the allocation truncates; the copy still uses the raw value — three small steps, each witnessed.</li>
+          <li><strong>Theorem.</strong> One unauthenticated request yields a controlled heap overflow, demonstrated on the device.</li>
+          <li><strong>Corollary.</strong> Two sibling parsers take the same header; one shared fix covers all three; a detection rule for negative lengths catches attempts.</li>
+        </ol>
+
+        <h2>Know which rung you are on</h2>
+        <p>Precision about the rungs is not pedantry; it is the difference between a notebook entry and a file number. Call a conjecture a theorem and you will eventually present a pattern as a fact. Call a proposition an axiom and you will never test the assumption that mattered.</p>
+        <p>Before writing anything down, ask what you have actually proven. A definition and an axiom you can write before the first packet. A conjecture you can write after the second observation. A theorem you write only when it runs — and the corollaries after that.</p>
+        <div class="callout">
+          <p>Conjecture gets a notebook entry. Theorem gets a file number.</p>
+        </div>
+      </div>
+
+      <footer class="article-foot reveal">
+        <a class="btn btn--ghost btn--sm" href="../index.html#field-notes">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          All Field Notes
+        </a>
+        <a class="btn btn--primary btn--sm" href="mailto:hello@7ames.bond">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+          Discuss this note
+        </a>
+      </footer>
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="../index.html" aria-label="7AMES.BOND — home">
+          <img src="../assets/logo.png" alt="7AMES.BOND" width="1009" height="202" loading="lazy">
+        </a>
+        <p>Offensive security research. Licensed to break.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="../index.html#dossier">Dossier</a>
+        <a href="../index.html#arsenal">Arsenal</a>
+        <a href="../index.html#doctrine">Doctrine</a>
+        <a href="../index.html#bench">Bench</a>
+        <a href="../index.html#field-notes">Field Notes</a>
+        <a href="../index.html#channel">Channel</a>
+        <a href="mailto:hello@7ames.bond">Email</a>
+      </nav>
+
+      <a class="footer__top" href="../index.html#top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </a>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> 7AMES.BOND — All rights reserved.</p>
+      <p class="footer__tag">Shaken, not stirred.</p>
+    </div>
+  </footer>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <script src="../assets/main.js" defer></script>
+</body>
+</html>

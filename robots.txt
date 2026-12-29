@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /notes/_template.html
+
+Sitemap: https://7ames.bond/sitemap.xml
+
