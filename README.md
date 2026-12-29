@@ -57,8 +57,8 @@ DNS records at the registrar:
 | AAAA | `@` | `2606:50c0:8003::153` |
 | CNAME | `www` | `purwowd.github.io` |
 | TXT | `_github-pages-challenge-purwowd` | token from GitHub Profile → Settings → Pages → Add a domain → `7ames.bond` |
-| TXT | `@` | `v=spf1 include:spf.efwd.registrar-servers.com ~all` |
-| TXT | `_dmarc` | `v=DMARC1; p=none; rua=mailto:hello@7ames.bond` |
+| TXT | `@` | `v=spf1 -all` |
+| TXT | `_dmarc` | `v=DMARC1; p=quarantine; sp=quarantine; adkim=s; aspf=s; rua=mailto:hello@7ames.bond; fo=1` |
 | CAA | `@` | `0 issue "letsencrypt.org"` |
 
 ## Security hardening
